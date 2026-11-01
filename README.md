@@ -66,8 +66,6 @@
 - Redux with React
 - Full Stack Project with Redux
 - Deployment with VPS
-- React Optimization
-- Github Mastering
 - Socket.IO
     - Socket Events
         - Connection + Disconnection
@@ -94,6 +92,8 @@
     - Chat Architecture(Optional)
 - Project with Socket.IO
 - Deployment with VPS
+- React Optimization
+- Github Mastering
 - GenAI
 - LLMs
 - Introduction to GenAI
