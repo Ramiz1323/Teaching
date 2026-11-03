@@ -93,6 +93,31 @@
 - Project with Socket.IO
 - Deployment with VPS
 - React Optimization
+    - Re-rendering
+    - Virtual DOM & Diffing
+    - React.memo
+    - Profiling
+    - React.memo()
+    - useMemo()
+    - useCallback()
+    - Avoid Inline Functions
+    - Lazy Loading & Splitting
+    - Suspense & Error Boundaries
+    - Bundle Size
+    - Key Prop Optimization
+    - List Virtualization
+    - State Management Optimization
+    - Context Api
+    - Debounce & Throttle
+    - API Optimization
+    - React Query
+    - Image Optimization
+    - Web Vitals
+    - Transitions & Deferred
+    - SSR, Hydration, and Concurrency
+    - JS Perdormance Optimization
+    - Component Design
+    - Interview Questions
 - Github Mastering
 - GenAI
 - LLMs

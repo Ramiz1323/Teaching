@@ -14,21 +14,21 @@ const App = () => {
       name: "raza",
       age: 21,
     });
-  }
+  };
 
   const changeAge = () => {
     setUser((prev) => ({
       ...prev,
       age: prev.age + 1,
     }));
-  }
+  };
 
   console.log("App rendered");
   return (
     <>
       <h2>Counter: {count}</h2>
       <button
-        className="bg-blue-500 p-1 rounded"
+        className="bg-blue-500 p-1 m-1 rounded"
         onClick={() => {
           setCount(count + 1);
         }}
@@ -36,7 +36,17 @@ const App = () => {
         Increment
       </button>
 
-      <About user={user}/>
+      <hr />
+
+      <About user={user} />
+
+      <button onClick={changeUser} className="bg-blue-500 p-1 rounded">
+        Change User
+      </button>
+
+      <button onClick={changeAge} className="bg-blue-500 p-1 m-1 rounded">
+        Change Age
+      </button>
     </>
   );
 };
