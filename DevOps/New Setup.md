@@ -28,6 +28,7 @@ nvm alias default 'lts/*'
 node -v
 npm -v
 
+git clone https://github.com/username/portfolio.git
 cd /var/www/portfolio
 npm ci
 npm run build
