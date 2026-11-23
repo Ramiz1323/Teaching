@@ -10,3 +10,15 @@ function calculateTotal(price, quantity) {
 
 console.log(calculateTotal(10, 5)); //50
 console.log(calculateTotal("hello", 5)); //NaN
+
+//DEMO
+function createUser(name, age, email) {
+  return {
+    name,
+    age,
+    email,
+  }
+}
+
+const user = createUser("John", 20, "john@example.com");
+console.log(user);

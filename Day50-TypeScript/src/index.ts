@@ -79,3 +79,17 @@ enum Role{
 
 let status: orderstatus = orderstatus.pending
 
+function indentity0(value: number ): number {
+    return value;
+}
+
+function indentity1(value: string): string {
+    return value;
+}
+
+function indentity<T>(value: T):  T{
+    return value;
+}
+
+const numberResult = indentity<number>(10);
+const stringResult = indentity<string>("Hello");
