@@ -128,6 +128,17 @@
         - Production DevOps and Advanced NGINX
         - Dynamic upstream configuration
         - Reverse proxy and Zero downtime , Hot-Reloading
+- Scaling Project
+    - Auto Scaling algorithms & Queuing theory
+    - Browser Multi-Threading & GPU Canvas 2D Rendering
+    - TypeScript & Next.js App Router
+    - Stateful WebSockets & Distributed Redis Pub/Sub Bus
+    - Linux Operating System Internals & Performance Tuning
+    - Linux Kernel Socket tuning & the C10K Problem
+    - NGINX Reverse proxy and Zero downtime Hot-Reloading
+    - Dockerode
+    - Concurrency Load Testing & SLA Benchmarking
+    - Cloud VPS Security Hardening & Gemini AI SRE Layer
 - Github Mastering
 - GenAI
 - LLMs
@@ -141,6 +152,8 @@
 - Email Verification with GenAI(OAuth2)
 - Tools in GenAI
 - Project with GenAI Tools(ChatBot)
+- Caching
+- DB Optimization
 - Chat Integration with GenAI
 - Ai message formatting
 - Integrate
