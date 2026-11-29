@@ -118,6 +118,16 @@
     - JS Perdormance Optimization
     - Component Design
     - Interview Questions
+- NGINX
+    - Reverse Proxy
+    - SSL/TLS & HTTPS with Let's Encrypt
+    - Advanced NGINX Configuration
+        - Load Balancing
+        - WebSockets and Real-Time Applications
+        - NGINX Performance Tuning, Monitoring, Security
+        - Production DevOps and Advanced NGINX
+        - Dynamic upstream configuration
+        - Reverse proxy and Zero downtime , Hot-Reloading
 - Github Mastering
 - GenAI
 - LLMs
