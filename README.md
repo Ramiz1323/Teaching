@@ -122,8 +122,9 @@
     - Reverse Proxy
     - SSL/TLS & HTTPS with Let's Encrypt
     - Advanced NGINX Configuration
-        - Load Balancing
         - WebSockets and Real-Time Applications
+        - Load Balancing
+        - Weighted Balancing
         - NGINX Performance Tuning, Monitoring, Security
         - Production DevOps and Advanced NGINX
         - Dynamic upstream configuration
@@ -140,6 +141,7 @@
     - Concurrency Load Testing & SLA Benchmarking
     - Cloud VPS Security Hardening & Gemini AI SRE Layer
 - Github Mastering
+- Postman
 - GenAI
 - LLMs
 - Introduction to GenAI
