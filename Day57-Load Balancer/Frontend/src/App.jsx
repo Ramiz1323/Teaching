@@ -6,6 +6,7 @@ const App = () => {
   const [history, setHistory] = useState([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  const [backendCount, setBackendCount] = useState(0);
 
   const request = async () => {
     const response = await fetch("/api");
@@ -135,7 +136,7 @@ const App = () => {
               </svg>
             </span>
           </div>
-          <p className="metric-value">03</p>
+          <p className="metric-value">{String(backendCount).padStart(2, "0")}</p>
           <p className="metric-note">Configured backend instances</p>
         </article>
         <article className="glass-panel metric-card">
@@ -250,7 +251,7 @@ const App = () => {
         </article>
       </section>
 
-      <BackendCard />
+      <BackendCard onBackendsChange={setBackendCount} />
       <RequestHistory history={history} onClear={clearHistory} />
 
       <footer className="mt-8 flex flex-col justify-between gap-2 border-t border-white/[0.06] pt-5 text-xs text-slate-600 sm:flex-row">
