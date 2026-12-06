@@ -6,7 +6,7 @@ module.exports = {
       instances: 1,
       exec_mode: "fork",
       env: {
-        PORT: 8080,
+        PORT: 8081,
         INSTANCE: "Backend-1",
         NODE_ENV: "production",
       },
@@ -17,7 +17,7 @@ module.exports = {
       instances: 1,
       exec_mode: "fork",
       env: {
-        PORT: 8081,
+        PORT: 8082,
         INSTANCE: "Backend-2",
         NODE_ENV: "production",
       },
@@ -28,7 +28,7 @@ module.exports = {
       instances: 1,
       exec_mode: "fork",
       env: {
-        PORT: 8082,
+        PORT: 8083,
         INSTANCE: "Backend-3",
         NODE_ENV: "production",
       },
