@@ -8,7 +8,7 @@ const App = () => {
   const [error, setError] = useState("");
 
   const request = async () => {
-    const response = await fetch("/api/request");
+    const response = await fetch("/api");
     if (!response.ok) {
       throw new Error(`Request failed with status ${response.status}`);
     }
