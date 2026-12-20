@@ -53,3 +53,6 @@ location /api/{
     proxy_buffer_size 8k;
     proxy_buffers 8 16k;
 }
+
+Rollback Command For Nginx File:
+sudo cp /etc/nginx/sites-available/clicksy.backup /etc/nginx/sites-available/clicksy && sudo nginx -t && sudo systemctl reload nginx
